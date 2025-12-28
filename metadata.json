@@ -1,0 +1,7 @@
+{
+  "name": "Pronto HVAC Services - Houston Lead Gen",
+  "description": "A high-converting, local lead-generation website for residential HVAC services in Houston, TX, optimized for 24/7 emergency calls.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
